@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050d1a;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #071426;
+    border-bottom: 1px solid #15365a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #22b8ff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #22b8ff;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg, #071426, #101b3d);
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #22b8ff;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 550px;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    width: fit-content;
+    background: #087df5;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #22b8ff;
+    transform: translateY(-3px);
+}
+
+section h2 {
+    color: #22b8ff;
+    margin-bottom: 22px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span {
+    background: #101f35;
+    border: 1px solid #24476b;
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    border-color: #22b8ff;
+    transform: translateY(-4px);
+}
+
+.project-card {
+    background: #101f35;
+    border: 1px solid #24476b;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 650px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #22b8ff;
+    transform: translateY(-4px);
+}
+
+.project-card h3 {
+    color: #22b8ff;
+    margin-bottom: 10px;
+}
+
+#about p,
+#contact p {
+    color: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #071426;
+    border-top: 1px solid #15365a;
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
