@@ -28,6 +28,12 @@ pipeline {
                 sh '''
                     cp target/devops-portfolio.war \
                     /var/lib/tomcat10/webapps/devops-portfolio.war
+
+
+             mv -f \
+            /var/lib/tomcat10/webapps/devops-portfolio.war.tmp \
+            /var/lib/tomcat10/webapps/devops-portfolio.war
+
                 '''
             }
         }
