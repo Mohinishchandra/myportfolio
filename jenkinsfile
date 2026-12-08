@@ -7,14 +7,11 @@ pipeline {
         stage('Checkout') {
             steps {
                 checkout scm
-                echo 'Source code checked out successfully'
             }
         }
 
         stage('Build') {
             steps {
-                sh 'java -version'
-                sh 'mvn -version'
                 sh 'mvn clean package'
             }
         }
@@ -25,15 +22,24 @@ pipeline {
                                  fingerprint: true
             }
         }
+
+        stage('Deploy to Tomcat') {
+            steps {
+                sh '''
+                    cp target/devops-portfolio.war \
+                    /var/lib/tomcat10/webapps/devops-portfolio.war
+                '''
+            }
+        }
     }
 
     post {
         success {
-            echo 'Build completed successfully!'
+            echo 'Application deployed successfully!'
         }
 
         failure {
-            echo 'Pipeline failed. Check the console output.'
+            echo 'Deployment failed. Check console output.'
         }
     }
 }
