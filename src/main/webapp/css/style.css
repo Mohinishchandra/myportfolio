@@ -386,5 +386,39 @@ footer {
     .section-title {
         font-size: 29px;
     }
+    .profile-image {
+    margin-bottom: 25px;
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 3px solid #60a5fa;
+    box-shadow: 0 0 25px rgba(96, 165, 250, 0.3);
+}
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.contact-links a {
+    padding: 12px 20px;
+    border: 1px solid rgba(96,165,250,.4);
+    border-radius: 8px;
+    color: #60a5fa;
+    transition: .3s;
+}
+
+.contact-links a:hover {
+    background: #60a5fa;
+    color: #08111f;
+    transform: translateY(-3px);
+}
 }
 

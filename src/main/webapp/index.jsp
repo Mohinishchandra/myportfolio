@@ -25,6 +25,9 @@
 <main>
 <section id="home" class="hero">
     <div class="hero-content">
+	    <div class="profile-image">
+    <img src="images/profile.png" alt="Mohinish Chandra">
+</div>
         <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
         <h1>Hi, I'm <span>Mohinish Chandra</span></h1>
         <h2>Aspiring DevOps & Cloud Engineer</h2>
@@ -132,17 +135,36 @@
     </div>
 </section>
 
+
 <section id="contact" class="section contact">
     <p class="eyebrow">LET'S CONNECT</p>
-    <h2 class="section-title">Have an Opportunity?</h2>
+    <h2 class="section-title">Let's Work Together</h2>
     <p>
-        I am interested in entry-level DevOps, Cloud and Linux
-        Administration opportunities. Let's connect!
+        I am open to opportunities in DevOps, Cloud Engineering
+        and Linux Administration.
     </p>
-    <a class="btn primary"
-       href="https://github.com/Mohinishchandra"
-       target="_blank" rel="noopener noreferrer">Visit My GitHub ↗</a>
+
+    <div class="contact-links">
+        <a href="mailto:mohnishchandra887@gmail.com">
+            ✉ Email Me
+        </a>
+
+        <a href="tel:+918450839733">
+            ☎ Call Me
+        </a>
+
+        <a href="https://www.linkedin.com/in/mohinish-chandra-101b1a229/"
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+        </a>
+
+        <a href="https://github.com/Mohinishchandra"
+           target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+        </a>
+    </div>
 </section>
+
 </main>
 
 <footer>
